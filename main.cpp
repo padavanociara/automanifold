@@ -32,20 +32,39 @@ void mod_cycle() {
     (void)acc;
 }
 
+void gcd_triple() {
+    int a = 24, b = 36, c = 60;
+    int g = a;
+    for (int d = g; d >= 1; --d) {
+        if (a % d == 0 && b % d == 0 && c % d == 0) { g = d; break; }
+    }
+    (void)g;
+}
+
+void count_bits() {
+    unsigned int n = 0b10110101u;
+    int bits = 0;
+    while (n != 0) {
+        bits += static_cast<int>(n & 1u);
+        n >>= 1;
+    }
+    (void)bits;
+}
+
 extern "C" int subtle_summit();
-extern "C" void lucid_maple();
-extern "C" void mellow_signal();
-extern "C" void golden_compass();
-extern "C" void lunar_harbor();
+extern "C" void vivid_orbit();
+extern "C" void eager_maple();
+extern "C" void golden_canyon();
 
 int main() {
     min_of_two();
     center_digit();
     is_palindrome();
     mod_cycle();
-    lucid_maple();
-    mellow_signal();
-    golden_compass();
-    lunar_harbor();
+    gcd_triple();
+    count_bits();
+    vivid_orbit();
+    eager_maple();
+    golden_canyon();
     return subtle_summit();
 }
